@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agente Turismo PE</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>Agente de Turismo em Pernambuco</h1>
+    <p>Projeto com Flask + LangGraph + RAG + LLM</p>
+
+    <div class="chat-box" id="chat-box">
+      <div class="message bot">
+        Olá! Sou um agente de turismo em Pernambuco. Posso responder dúvidas, montar roteiros, resumir informações, recomendar destinos e criar checklists com base na minha base de conhecimento.
+      </div>
+    </div>
+
+    <form id="chat-form" class="chat-form">
+      <input
+        type="text"
+        id="user-input"
+        placeholder="Digite sua pergunta aqui..."
+        autocomplete="off"
+        required
+      >
+      <button type="submit">Enviar</button>
+    </form>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
